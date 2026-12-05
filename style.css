@@ -98,6 +98,45 @@ body {
     background-color: #142d54;
 }
 
+.main-part {
+    padding: 35px 0 45px 0;
+}
+
+.section-heading {
+    font-size: 19px;
+    color: #1b3b6f;
+    margin-bottom: 20px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #1b3b6f;
+    display: inline-block;
+}
+
+.cards-row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background-color: #ffffff;
+    border: 1px solid #d8dee6;
+    border-radius: 5px;
+    width: 23.5%;
+    padding: 18px 14px;
+    margin-bottom: 18px;
+}
+
+.info-card h3 {
+    font-size: 16px;
+    color: #1b3b6f;
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    font-size: 13px;
+    color: #555555;
+}
+
 .footer-box {
     background-color: #1e293b;
     color: #e2e8f0;
@@ -157,12 +196,20 @@ body {
 }
 
 @media (max-width: 768px) {
+    .info-card {
+        width: 48%;
+    }
+
     .footer-col {
         width: 100%;
     }
 }
 
 @media (max-width: 480px) {
+    .info-card {
+        width: 100%;
+    }
+
     .nav-menu {
         flex-direction: column;
         text-align: center;
